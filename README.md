@@ -10,6 +10,8 @@ Client → `127.0.0.1:8080` → Nginx → private Docker network → Python app 
 
 Only Nginx publishes a host port. The Python application remains internal to Docker.
 
+![SOCIRIS architecture diagram](docs/architecture-preview.png)
+
 ## Features
 
 - Two-service Docker Compose stack
@@ -59,6 +61,7 @@ A green workflow proves that this bounded smoke test passed for that commit. It 
 ## Operations and evidence
 
 - [Operations and Log Guide](docs/operations.md) — startup, health checks, bounded log review, troubleshooting sequence, safe shutdown, and privacy rules
+- [Application Outage Incident Runbook](docs/incident-app-unavailable.md) — controlled failure, diagnosis, recovery, persistence verification, and claim boundaries
 - [Verification Evidence](docs/verification.md) — local persistence, failure, graceful shutdown, and recovery evidence
 
 ## Verified behavior
